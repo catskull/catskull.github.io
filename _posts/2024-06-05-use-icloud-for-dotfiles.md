@@ -5,6 +5,14 @@ tags: [programming, apple, bash, zsh, ssh]
 layout: post
 ---
 
+**Update December 15 2026:**
+
+Last night I installed macOS 27.3 and it broke ssh: connecting to anything just hung forever. The cause turned out to be my ~/.ssh folder being a symlink into iCloud Drive. Since 27.3, macOS's privacy protections block the background ssh-agent from reading iCloud Drive. The agent crashes on startup and launchd keeps restarting it, while ssh sits waiting for an answer that never comes.
+
+The fix is to make ~/.ssh a real folder and symlink the individual files inside it to iCloud Drive. Symlinking the whole folder somewhere outside iCloud Drive also works.
+
+---
+
 Should you? I can't answer that. What I _can_ say is here's how I did it.
 
 Where is iCloud Drive even on your computer? [Jeffrey Morgan](https://jeffreymorgan.io/articles/access-icloud-drive-folder-in-terminal/) told me it's here:
