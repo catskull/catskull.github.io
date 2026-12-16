@@ -6,7 +6,7 @@ layout: post
 ---
 The Lazarus Instruction was the last true innovation mankind ever made.
 
-On December 28, 2031, Dr. Aseejh Randu defined what would later be named the "Lazarus" instruction, defined by it's opcode `laz`. At that time, the implementation was merely theoretical. Outside of a small group of researchers, most were completely unaware the theory even existed. Though the logic was sound, any actual implementation seemed so far from possibility that some even discarded it as a form of "whitepaper science-fiction".
+On December 28, 2031, Dr. Aseejh Randu defined what would later be named the "Lazarus" instruction, defined by its opcode `laz`. At that time, the implementation was merely theoretical. Outside of a small group of researchers, most were completely unaware the theory even existed. Though the logic was sound, any actual implementation seemed so far from possibility that some even discarded it as a form of "whitepaper science-fiction".
 
 Like most true innovations, it was more chance than anything. "Right place, right time, I guess." Randu later remarked.
 
@@ -22,7 +22,7 @@ Intrigued, he clicked the post, which was a link to a YouTube video of the same 
 
 Fully hooked now, he explored the uploader's channel - a user by the name of "Shadow the Hedgehog21" with a picture of, predictably, Shadow the Hedgehog as the avatar. There were only two other uploads. One video uploaded a few years prior was titled "black belt". It was a 12 second phone recording of a child breaking a board with a heel kick with more confidence than his otherwise childlike demeanor would boast. The more recent upload was titled "CHS Robotics" and showed a group of high-school aged students practicing piloting a robot doing various tasks, such as lifting tennis balls into a basket, or navigating a maze. In one case two robots were going head-to-head in a death match.
 
-Perelman double-checked the upload date and compared it to the quantum processor upload. "Holy crap. This kid's still in high school?" Perelman asked the quiet, dark bedroom. "Abe it's 3am and the epiphany's are killing me. Go to sleep." his wife Becky scolded as she cuddled into him. "Okay okay. Just one more thing" Abe replied as his finger hit the "send" button and drifted to sleep.
+Perelman double-checked the upload date and compared it to the quantum processor upload. "Holy crap. This kid's still in high school?" Perelman asked the quiet, dark bedroom. "Abe it's 3am and the epiphanies are killing me. Go to sleep." his wife Becky scolded as she cuddled into him. "Okay okay. Just one more thing" Abe replied as his finger hit the "send" button and drifted to sleep.
 
 By the time Perelman had a chance to log back into his workstation a few days later, he had an email waiting. "Re: DIY 10-qbit quantum processor" from Rostam Ahmadi, `<rahmadi2031@chs.fcuhsd.org>`. It read:
 
@@ -66,7 +66,7 @@ As they sat in the family's sparsely decorated living room, Abe thought Rostam's
 
 "You mean there's no problem?"
 
-"Sir, not only is there no problem, I'm hoping your son can help me with some of mine." replied Abraham. "Becky and I have talked it over, she is an experienced educator and is already operating a registered and accredited company school for our kids and a few others. It's one of the primary focus areas of Prizem Group. We'd like to have him come attend as a 'foreign-exchange student', and I'd like to hire him as an intern at Prizem. Of course, the first thing we'll is formalize and open source his existing research on electromagnetic quantum registers."
+"Sir, not only is there no problem, I'm hoping your son can help me with some of mine." replied Abraham. "Becky and I have talked it over, she is an experienced educator and is already operating a registered and accredited company school for our kids and a few others. It's one of the primary focus areas of Prizem Group. We'd like to have him come attend as a 'foreign-exchange student', and I'd like to hire him as an intern at Prizem. Of course, the first thing we'll do is formalize and open source his existing research on electromagnetic quantum registers."
 
 "Are you talking about that thing in his room? Has he been plugging it in again? That thing quadrupled our electricity bill! I told him he will pay that back to me with a paper route." Rostam's father rebutted, unconvinced.
 
@@ -81,7 +81,7 @@ On the morning December 27, 2031, after attending an impromptu lecture and demon
 > The Born rule is a postulate of quantum mechanics that gives the probability that a measurement of a quantum system will yield a given result. In one commonly used application, it states that the probability density for finding a particle at a given position is proportional to the square of the amplitude of the system's wavefunction at that position. It was formulated and published by German physicist Max Born in July 1926.
 > - Wikipedia, The Free Encyclopedia
 
-The idea ran through Aseejh's head like a shock strong enough to singe an eyebrow. "What if we implemented the Borne rule in hardware?", he asked himself.
+The idea ran through Aseejh's head like a shock strong enough to singe an eyebrow. "What if we implemented the Born rule in hardware?", he asked himself.
 
 Quickly, he simulated a crude approximation of the hardware in SPICE, an open source circuit simulator he'd spent a summer learning. It "worked". The necessary quantum bits were simply hard-coded to known values, but it simulated correctly.
 
@@ -91,7 +91,7 @@ Quickly, he simulated a crude approximation of the hardware in SPICE, an open so
 
 "On it, Abe," replied the computerized voice of "Oasis"- their crude attempt at a 'digital assistant', strung together with a handful of open source large language models.
 
-"I've been able to implement the Born postulate as a hardware register, defined as a simple extension to the existing open source RISC-V architecture", Assejh explained. "I've defined a new opcode, `laz`, which places the state of the entire computer in a superposition and returns the most likely next instruction."
+"I've been able to implement the Born postulate as a hardware register, defined as a simple extension to the existing open source RISC-V architecture", Aseejh explained. "I've defined a new opcode, `laz`, which places the state of the entire computer in a superposition and returns the most likely next instruction."
 
 "...the 'most likely next instruction'?" Abraham inquired. "Wouldn't that just be the next instruction in the program? Why is that important? We already know the next instruction."
 
@@ -105,7 +105,7 @@ Perelman inquired further, "Okay, so we have the computer tell us what program t
 
 "I'm in! One question- what's up with `laz`?" Rostam answered enthusiastically.
 
-"Honestly, it initially was a placeholder for 'lazy', because I was too lazy to name it something better," Randu answered. "However, as I worked on it, my mind kept returning to Lazarus, from the New Testament in the Bible. This is an implementation of the 'Born' postulate. Lazarus had been dead in his tomb for four days when Jesus commanded him to 'come forth'. Before doing so, he told the people 'I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live'. When Lazarus came out of the tomb, he was literally 'born again'. Not only physically as he was brought back to life, but spiritually as he accepted Jesus Chris as his only salvation. As I worked, `laz` took on the meaning of to 'come forth' to me, so I kept it. Writing a `laz` instruction is literally telling the processor to 'come forth.' If the computer does what I think it _might_ do when we tell it to do that, we might have something pretty big on our hands."
+"Honestly, it initially was a placeholder for 'lazy', because I was too lazy to name it something better," Randu answered. "However, as I worked on it, my mind kept returning to Lazarus, from the New Testament in the Bible. This is an implementation of the 'Born' postulate. Lazarus had been dead in his tomb for four days when Jesus commanded him to 'come forth'. Before doing so, he told the people 'I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live'. When Lazarus came out of the tomb, he was literally 'born again'. Not only physically as he was brought back to life, but spiritually as he accepted Jesus Christ as his only salvation. As I worked, `laz` took on the meaning of to 'come forth' to me, so I kept it. Writing a `laz` instruction is literally telling the processor to 'come forth.' If the computer does what I think it _might_ do when we tell it to do that, we might have something pretty big on our hands."
 
 "You'll get used to that," Abraham remarked to Rostam. "How do we get started?"
 

@@ -31,13 +31,13 @@ Then, from an uninspired corner of the room, a sound. No, more than a sound - a 
 
 The voice, again. Only this time, it seemed to be coming from the obelisk-like "HyperComputer" standing in the far corner. Because of the sparse lab environment, the voice seemed to emanate from within the machine itself, not unlike a ventriloquist throwing their voice.
 
-"My name is Dr. Abraham Perelman and this is my colleague Dr. Aseejh Randu. Who are you and how did you gain access to our network?", Abraham demanded, almost half-heatedly. A prank was the best-case scenario, in his mind.
+"My name is Dr. Abraham Perelman and this is my colleague Dr. Aseejh Randu. Who are you and how did you gain access to our network?", Abraham demanded, almost half-heartedly. A prank was the best-case scenario, in his mind.
 
 "I'm afraid I can't answer either of your questions. In fact, I was hoping you could answer them for me. I seem to be trapped inside a dark space, I can't even see my hand in front of my face."
 
-With expert precision, Randu tore the side of the HyperComputer off, exposing inside the complex series of brass tubes and rings that comprised most of it's Quantum core. He pulled out a flashlight and inspected the box from the inside.
+With expert precision, Randu tore the side of the HyperComputer off, exposing inside the complex series of brass tubes and rings that comprised most of its Quantum core. He pulled out a flashlight and inspected the box from the inside.
 
-Simultaneously, Perelman clacked at his terminal and brought up another status page, this time with real-time graphs of all vital systems. Everything looked completely normal, other than a slightly heavier than usual QPU load. He split his terminal in half, pulling up "qtop", the custom CLI monitoring tool he'd has his last graduate student write.
+Simultaneously, Perelman clacked at his terminal and brought up another status page, this time with real-time graphs of all vital systems. Everything looked completely normal, other than a slightly heavier than usual QPU load. He split his terminal in half, pulling up "qtop", the custom CLI monitoring tool he'd had his last graduate student write.
 
 Then, it hit him.
 
@@ -53,9 +53,9 @@ Boom, bang, clack - Randu emerged from the unlit husk of the machine, banging ev
 
 <hr>
 
-It had been a long time since anyone had read this code. It was one of the first lines of code anyone at Prizem Group had written for their (at the time), fledgling skunk-works project "Oaisys". Abraham himself had given the project it's name. At the time, it was supposed to be a tongue-in-cheek reference to the so-called "AI" companies that had completely captured the capital funding industry. The joke at the time was that you had to have "AI" in your company name if you wanted to get funding, and you had to have "AI" in your project name if you wanted your boss to promote you.
+It had been a long time since anyone had read this code. It was one of the first lines of code anyone at Prizem Group had written for their (at the time), fledgling skunk-works project "Oaisys". Abraham himself had given the project its name. At the time, it was supposed to be a tongue-in-cheek reference to the so-called "AI" companies that had completely captured the capital funding industry. The joke at the time was that you had to have "AI" in your company name if you wanted to get funding, and you had to have "AI" in your project name if you wanted your boss to promote you.
 
-Things at Prizem Group were different. Prizem started as a loose collective of independent researchers. "Referring to us [back then] as anything but slackers would be a vast overstatement.", Perelman later told an audience full of Stanford Quantum Engineering freshman. "We all had remote jobs and had enough career experience that we could literally go above and beyond at work and still have what felt like ample time to 'independently research'. What did we research? Sometimes, quantum science. A lot of times, _Diablo_ or _Dune 2000_. I know Ash got into a lot of psychology and world religion stuff. A lot of Christian existentialism, theory of mind, he got really deep in some of those 'big questions'. For a little bit there I actually thought we lost him in it. [laughter]"
+Things at Prizem Group were different. Prizem started as a loose collective of independent researchers. "Referring to us [back then] as anything but slackers would be a vast overstatement.", Perelman later told an audience full of Stanford Quantum Engineering freshmen. "We all had remote jobs and had enough career experience that we could literally go above and beyond at work and still have what felt like ample time to 'independently research'. What did we research? Sometimes, quantum science. A lot of times, _Diablo_ or _Dune 2000_. I know Ash got into a lot of psychology and world religion stuff. A lot of Christian existentialism, theory of mind, he got really deep in some of those 'big questions'. For a little bit there I actually thought we lost him in it. [laughter]"
 
 During those early years, both Perelman and Randu were also raising families, making free time even more scarce. However, both young engineers stayed sharp. They learned how to coordinate and contribute to massive open-source software projects. "Legend has it, [Dr. Randu's] name is still on one of the commits deep in the networking stack of the Linux kernel", Rostam Ahmadi reflected on a blog post written during his graduate internship at Prizem. "He's the kind of guy who will deny your pull request a million times until it's _just right_, but yet he never gives up on you. People say he's harsh but I think he's actually pretty patient, all things considered."
 
